@@ -1,12 +1,12 @@
 {
- "v": "1.8.2",
+ "v": "1.8.3",
  "base": "45.8.2",
- "size": 3378140,
- "sum": "25a2d75fac086f2a994942f7d90baa4827ccf8058de3a8690e39a4083b3ecdc2",
+ "size": 3378201,
+ "sum": "fabd74f36aa856b82add2c244f6355e9881ee0a00891dce9976a8b54cdac21bb",
  "baseSum": "995589212d0daceb6e37e828dcc565765c343aba9bf2b7acbc4f912c8b1be3b3",
  "baseSize": 158598101,
  "patchSum": "3737e3f5d7df4d4a94a1396d57eaf27684d54aa81bcba565d332663a9f8abbff",
  "patchSize": 146208,
  "exeSum": "638b890bae4af9d1c5b415bed90b02838beea8666ac1bae11b23af5ec516decc",
- "notes": "- 캐릭터, 조각, 레퍼런스 폴더가 가나다순으로 바뀌던 오류 수정\n- NAIS 파일을 불러올 때 폴더 순서, 항목 순서, 폴더 색도 함께 가져옴\n- 이미 불러온 뒤에도 순서만 NAIS와 같게 바꿀 수 있음 (설정 > 백업과 불러오기 > 설정 불러오기)\n- 폴더 줄 어디를 잡아도 끌어서 옮길 수 있고, 다른 폴더가 위아래로 비켜남"
+ "notes": ""
 }
