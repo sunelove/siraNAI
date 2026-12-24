@@ -1,12 +1,12 @@
 {
- "v": "1.8.0",
+ "v": "1.8.1",
  "base": "45.8.2",
- "size": 3376290,
- "sum": "cb679246b753e7472d573b7ec0524ce57487aa8e3f55b999c2972efa7751e6d1",
+ "size": 3376447,
+ "sum": "1f52d5ca33d4c4181beed829f31744235ab12c1ac0e94b5a8dd6c0bb6e2ca1da",
  "baseSum": "995589212d0daceb6e37e828dcc565765c343aba9bf2b7acbc4f912c8b1be3b3",
  "baseSize": 158598101,
  "patchSum": "3737e3f5d7df4d4a94a1396d57eaf27684d54aa81bcba565d332663a9f8abbff",
  "patchSize": 146208,
  "exeSum": "638b890bae4af9d1c5b415bed90b02838beea8666ac1bae11b23af5ec516decc",
- "notes": "- 앱에서 바뀐 부분만 내려받아 업데이트\n- 프롬프트 찾기(Ctrl+F)와 최근 이미지 검색\n- 이미지를 레퍼런스와 라이브러리로 끌어다 놓기\n- 이미지 확대와 단축키 변경\n- 추천 태그도 Ctrl+Z로 취소\n- 프롬프트 칸 높이 조절 오류 수정"
+ "notes": "- 강조한 태그의 글자 뒤도 색칠. 숫자가 클수록 진하게 표시\n- '끌어서 높이 조절' 안내가 글자를 가리지 않게 삭제\n- 씬 화면 위쪽 단추가 두 줄로 나오는 경우를 줄임"
 }
