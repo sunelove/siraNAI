@@ -35,11 +35,11 @@ Windows용 무료 프로그램입니다.
 
 ## 설치 방법
 
-1. [최신 릴리즈 페이지](https://github.com/sunelove/siraNAI/releases/latest)에서 zip 파일을 받습니다.
-2. 압축을 풀고 `siraNAI.exe`를 실행합니다. ("Windows의 PC 보호" 창이 뜨면 **추가 정보** > **실행**을 누르세요.)
+1. [siraNAI-setup.exe](https://github.com/sunelove/siraNAI/raw/main/siraNAI-setup.exe)를 받아 실행합니다. ("Windows의 PC 보호" 창이 뜨면 **추가 정보** > **실행**을 누르세요.)
+2. 설치 파일이 최신 버전을 내려받아 설치합니다. 인터넷에 연결되어 있어야 합니다.
 3. 처음 실행할 때 안내에 따라 API 키를 연결합니다.
 
-새 버전이 나오면 프로그램 위쪽에 업데이트 버튼이 표시됩니다.
+새 버전이 나오면 프로그램 위쪽에 업데이트 버튼이 표시됩니다. 바뀐 내용은 [업데이트 내역](CHANGELOG.md)에서 볼 수 있습니다.
 
 ## 필요한 API 키와 비용
 
