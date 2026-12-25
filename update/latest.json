@@ -1,8 +1,8 @@
 {
- "v": "1.8.57",
+ "v": "1.8.58",
  "base": "45.8.2",
- "size": 5594752,
- "sum": "69209efce1de225379bc0c60d6c2682fc180a406f1b38a1a0b2fa30214d0f3c2",
+ "size": 5594486,
+ "sum": "a54ecbfb9cec0defdf31fa86086e0d9164332d7157cdcda0882819069cb47ee9",
  "baseSum": "995589212d0daceb6e37e828dcc565765c343aba9bf2b7acbc4f912c8b1be3b3",
  "baseSize": 158598101,
  "patchSum": "3737e3f5d7df4d4a94a1396d57eaf27684d54aa81bcba565d332663a9f8abbff",
